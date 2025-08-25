@@ -61,19 +61,19 @@ const NavBar = () => {
         <div>
 
 
-            <header class="banner" role="banner">
+            <header className="banner" role="banner">
 
-                <nav class="navbar" role="navigation" aria-label="menu">
+                <nav className="navbar" role="navigation" aria-label="menu">
 
                     <Link to="/">
                         <img src={logo} className=" ml-32" />
                     </Link>
 
-                    <ul class="menuNav">
-                        <li class="dropdown nav-link nav-link-fade-up transition-all duration-700" onMouseOver={showHandler} >
+                    <ul className="menuNav">
+                        <li className="dropdown nav-link nav-link-fade-up transition-all duration-700" onMouseOver={showHandler} >
                             BEST SELLERS
                             {show && <div>
-                                <ul class="dropdown-nav" onMouseLeave={dontShowHandler} >
+                                <ul className="dropdown-nav" onMouseLeave={dontShowHandler} >
 
                                     <BestSellers > </BestSellers>
 
@@ -84,18 +84,18 @@ const NavBar = () => {
                         </li >
 
 
-                        <li class="dropdown nav-link nav-link-fade-up" onMouseOver={showHandler2} >
+                        <li className="dropdown nav-link nav-link-fade-up" onMouseOver={showHandler2} >
                             GIFT SETS
-                            {show2 && <ul class="dropdown-nav dropdown-nav2" onMouseLeave={dontShowHandler}>
+                            {show2 && <ul className="dropdown-nav dropdown-nav2" onMouseLeave={dontShowHandler}>
                                 <GiftSets />
                             </ul>}
 
                         </li>
 
 
-                        <li class="dropdown nav-link nav-link-fade-up" onMouseOver={showHandler3} >
+                        <li className="dropdown nav-link nav-link-fade-up" onMouseOver={showHandler3} >
                             SHOP RANGE
-                            {show3 && <ul class="dropdown-nav dropdown-nav3" onMouseLeave={dontShowHandler}>
+                            {show3 && <ul className="dropdown-nav dropdown-nav3" onMouseLeave={dontShowHandler}>
                                 <Body />
                             </ul>}
 
@@ -149,25 +149,25 @@ export default NavBar
 
 
 
-             <div class="container">
-                <div class="dropdown" onMouseOver={showHandler}>
-                    <button class="dropbtn">Dropdown</button>
-                    <div class="dropdown-content" onMouseLeave={dontShowHandler}>
+             <div className="container">
+                <div className="dropdown" onMouseOver={showHandler}>
+                    <button className="dropbtn">Dropdown</button>
+                    <div className="dropdown-content" onMouseLeave={dontShowHandler}>
                      {show && <BestSellers /> }
                     </div>
                 </div>
 
-                <div class="dropdown" onMouseOver={showHandler2}>
-                    <button class="dropbtn">Dropdown</button>
-                    <div class="dropdown-content" onMouseLeave={dontShowHandler}>
+                <div className="dropdown" onMouseOver={showHandler2}>
+                    <button className="dropbtn">Dropdown</button>
+                    <div className="dropdown-content" onMouseLeave={dontShowHandler}>
                     {show2 && <GiftSets /> }
                     </div>
                 </div>
 
 
-                <div class="dropdown">
-                    <button class="dropbtn">Dropdown</button>
-                    <div class="dropdown-content">
+                <div className="dropdown">
+                    <button className="dropbtn">Dropdown</button>
+                    <div className="dropdown-content">
                         Link 1
                         Link 2
                         Link 3

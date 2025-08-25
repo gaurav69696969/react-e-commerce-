@@ -3,19 +3,14 @@ import Slider from "react-slick";
 
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-import car1 from "../assets/car1.png"
-import car2 from "../assets/car2.png"
-import car3 from "../assets/car3.png"
 
-import { FaArrowRight } from "react-icons/fa"
+import car1 from "../assets/car1.png";
+import car2 from "../assets/car2.png";
+import car3 from "../assets/car3.png";
 
-;
-
+import { FaArrowRight } from "react-icons/fa";
 
 export default class SimpleSlider extends Component {
-
-
-
   render() {
     const settings = {
       infinite: true,
@@ -27,34 +22,40 @@ export default class SimpleSlider extends Component {
       <div className="carousel-contain mt-6">
         <Slider {...settings}>
           <div>
-            <img src={car1} className="car-pic" />
+            <img src={car1} alt="car1" className="car-pic" />
           </div>
 
           <div>
-            <img src="https://cdn.shopify.com/s/files/1/0081/7374/8305/files/MicrosoftTeams-image_1920x.jpg?v=1649185990" className="car-pic" />
-          </div>
-
-
-        
-
-          <div>
-            <img src="https://cdn.shopify.com/s/files/1/0081/7374/8305/files/Desktop_Hydrating_Spring_Web_banner_1920x.jpg?v=1648834445" className="car-pic" />
+            <img
+              src="https://cdn.shopify.com/s/files/1/0081/7374/8305/files/MicrosoftTeams-image_1920x.jpg?v=1649185990"
+              alt="banner1"
+              className="car-pic"
+            />
           </div>
 
           <div>
-            <img src="https://cdn.shopify.com/s/files/1/0081/7374/8305/files/Desktop_03-06_Deep_Cleanse_Haircare_1920x.jpg?v=1646555947" className="car-pic" />
+            <img
+              src="https://cdn.shopify.com/s/files/1/0081/7374/8305/files/Desktop_Hydrating_Spring_Web_banner_1920x.jpg?v=1648834445"
+              alt="banner2"
+              className="car-pic"
+            />
           </div>
 
           <div>
-            <img src={car2} className="car-pic" />
+            <img
+              src="https://cdn.shopify.com/s/files/1/0081/7374/8305/files/Desktop_03-06_Deep_Cleanse_Haircare_1920x.jpg?v=1646555947"
+              alt="banner3"
+              className="car-pic"
+            />
           </div>
 
           <div>
-            <img src={car3} className="car-pic" />
+            <img src={car2} alt="car2" className="car-pic" />
           </div>
 
-
-
+          <div>
+            <img src={car3} alt="car3" className="car-pic" />
+          </div>
         </Slider>
       </div>
     );
